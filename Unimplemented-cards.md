@@ -10,6 +10,9 @@
 ### The Archmaester's Key
 * **Archmaester's Key:** Not implemented
 
+### Streets of King's Landing
+* **Valyrian's Crew:** The facedown cards often do not act as if they're facedown, and playing events is especially buggy.
+
 ### In Daznak's Pit
 * **Double-Dealing:** Not implemented
 
@@ -49,3 +52,5 @@
 * **Defiance:** Not implemented
 * **Parley at Storm's End:** Not implemented
 * **Outwit:** Not implemented
+
+
